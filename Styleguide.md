@@ -19,7 +19,7 @@ only indent one tab per level, no adjustment to receiver of cascade, etc.
     veryLongKeywordMessageWith: aParameter1
         with: aParameter2
         with: aParameter2;
-    yourself;
+    yourself
 ```
 ### return:
 no dot after return, no space after ^
