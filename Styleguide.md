@@ -4,7 +4,7 @@ should be similar to morphic
 use them
 
 ### empty lines:
-no empty lines at begining
+no empty lines at beginning
 ```
 SomeClass>>doSomething
   "comment"
