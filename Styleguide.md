@@ -1,8 +1,5 @@
 ### Style should be similar to the one used morphic.
 
-## cascades:
-use them
-
 ## empty lines:
 no empty lines at beginning
 ```
