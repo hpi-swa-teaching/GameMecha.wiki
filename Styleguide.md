@@ -1,4 +1,5 @@
 ### Style should be similar to the one used morphic.
+### If you have a question which is not covered by the style guide, extend the styleguide and inform the team members about your changes
 
 ## empty lines:
 no empty lines at beginning
