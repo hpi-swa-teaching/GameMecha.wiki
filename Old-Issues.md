@@ -9,7 +9,7 @@
 - Kollisionsgruppen
 - Keyboard Handling
 ### Vielleicht
-- Keyboard Profiling (
+- Keyboard Profiling (Remapping Keys)
 ### Eher nicht
 - Quadtree für Collision
 - Github resource loading
