@@ -56,3 +56,6 @@ submorphs do: [:aMorph | aMorph adaptToWorld: aWorld].
 stepping and presenter
 
 initialization
+## class names:
+use camel case and prefix
+```GmClassName```
