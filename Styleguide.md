@@ -33,8 +33,3 @@ Category Names:
 stepping and presenter
 
 initialization
-
-
-Kaskaden:
-
-benutzt sie!
