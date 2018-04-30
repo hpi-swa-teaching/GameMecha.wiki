@@ -8,7 +8,12 @@ SomeClass>>doSomething
 ```
 ### indention:
 ```
-
+^someObject
+  message;
+    veryLongKeywordMessageWith: aParameter1
+    with: aParameter2
+    with: aParameter2;
+  yourself;
 ```
 ### return:
 ```
