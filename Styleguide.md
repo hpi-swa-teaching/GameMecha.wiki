@@ -33,8 +33,15 @@ no dot at end of block
 
 return of last statement will be returned [nice to know]
 
+**examples for a good block:**
 ```
 submorphs do: [:aMorph | aMorph adaptToWorld: aWorld].
+```
+```
+(cache == nil)
+  ifFalse:
+    [str := cache at: aSymbol ifAbsent: [#’’].
+    (str == #’’) ifFalse: [^str]].
 ```
 ### Category Names:
 
