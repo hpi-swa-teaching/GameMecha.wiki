@@ -4,3 +4,4 @@
 * Stick to the schedule
 * We start each meeting by outlining the goals of the meeting
 * Keep it short and simple. No beating around the bush
+* Each meeting needs an agenda
