@@ -4,7 +4,7 @@
 - Einführung für die Library
 - Particles
 - Wiederholende Textues
-- Sprite loading
+- Sprite loading (mit placeholder image)
 - Soundausgabe
 - Kollisionsgruppen
 - Keyboard Handling
