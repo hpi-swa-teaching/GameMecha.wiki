@@ -1,4 +1,4 @@
-should be similar to morphic
+# Style should be similar to the one used morphic.
 
 ### cascades:
 use them
@@ -9,6 +9,11 @@ no empty lines at beginning
 SomeClass>>doSomething
   "comment"
   | temp1 temp2 |
+  self abandon.
+```
+not even when there is no comment or variables
+```
+SomeClass>>doSomething
   self abandon.
 ```
 ### indentation:
