@@ -2,7 +2,8 @@ No dots after return
 
 should be similar to morphic
 
-doSomething
+```
+SomeClass>>doSomething
   "comment"
   | temp1 temp2 |
   self abandon.
