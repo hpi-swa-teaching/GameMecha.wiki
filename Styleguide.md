@@ -1,6 +1,7 @@
 should be similar to morphic
 
-use cascades
+### cascades:
+use them
 
 ### empty lines:
 no empty lines at begining
