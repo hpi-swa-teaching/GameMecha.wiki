@@ -15,11 +15,11 @@ SomeClass>>doSomething
 only indent one tab per level, no adjustment to receiver of cascade, etc.
 ```
 ^someObject
-  message;
+    message;
     veryLongKeywordMessageWith: aParameter1
-    with: aParameter2
-    with: aParameter2;
-  yourself;
+        with: aParameter2
+        with: aParameter2;
+    yourself;
 ```
 ### return:
 no dot after return, no space after ^
