@@ -2,6 +2,7 @@ should be similar to morphic
 
 use cascades
 
+### empty lines:
 no empty lines at begining
 ```
 SomeClass>>doSomething
@@ -9,7 +10,8 @@ SomeClass>>doSomething
   | temp1 temp2 |
   self abandon.
 ```
-### indention:
+### indentation:
+only indent one tab per level, no adjustment to receiver of cascade, etc.
 ```
 ^someObject
   message;
@@ -19,13 +21,15 @@ SomeClass>>doSomething
   yourself;
 ```
 ### return:
+no dot after return, no space after ^
 ```
 ^true
 ```
-Temporary Variables
+### temporary variables:
 
-sei sparsam mit temporären Variablen (meist ist es besser eine neue Funktion anzulegen)
-### Blöcke:
+in general: only use them if you need them more than once, else it may be better to create a new method for it
+
+### blocks:
 
 descriptive iterator names
 
@@ -43,7 +47,7 @@ submorphs do: [:aMorph | aMorph adaptToWorld: aWorld].
     [str := cache at: aSymbol ifAbsent: [#’’].
     (str == #’’) ifFalse: [^str]].
 ```
-### Category Names:
+### category names:
 
 stepping and presenter
 
