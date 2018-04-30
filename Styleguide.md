@@ -6,18 +6,18 @@ SomeClass>>doSomething
   | temp1 temp2 |
   self abandon.
 ```
-indention:
+### indention:
 ```
 
 ```
-return:
+### return:
 ```
 ^true
 ```
 Temporary Variables
 
 sei sparsam mit temporären Variablen (meist ist es besser eine neue Funktion anzulegen)
-Blöcke:
+### Blöcke:
 
 descriptive iterator names
 
@@ -28,7 +28,7 @@ return of last statement will be returned [nice to know]
 ```
 submorphs do: [:aMorph | aMorph adaptToWorld: aWorld].
 ```
-Category Names:
+### Category Names:
 
 stepping and presenter
 
