@@ -1,9 +1,9 @@
 ### Style should be similar to the one used morphic.
 
-### cascades:
+## cascades:
 use them
 
-### empty lines:
+## empty lines:
 no empty lines at beginning
 ```
 SomeClass>>doSomething
@@ -16,7 +16,7 @@ not even when there is no comment or variables
 SomeClass>>doSomething
   self abandon.
 ```
-### indentation:
+## indentation:
 only indent one tab per level, no adjustment to receiver of cascade, etc.
 ```
 ^someObject
@@ -26,16 +26,16 @@ only indent one tab per level, no adjustment to receiver of cascade, etc.
         with: aParameter2;
     yourself
 ```
-### return:
+## return:
 no dot after return, no space after ^
 ```
 ^true
 ```
-### temporary variables:
+## temporary variables:
 
 in general: only use them if you need them more than once, else it may be better to create a new method for it
 
-### blocks:
+## blocks:
 
 descriptive iterator names
 
@@ -53,7 +53,7 @@ submorphs do: [:aMorph | aMorph adaptToWorld: aWorld].
     [str := cache at: aSymbol ifAbsent: [#’’].
     (str == #’’) ifFalse: [^str]].
 ```
-### category names:
+## category names:
 
 stepping and presenter
 
