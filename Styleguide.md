@@ -14,3 +14,4 @@ Return:
 ```
 ^true
 ```
+sei sparsam mit temporären Variablen (meist ist es besser eine neue Funktion anzulegen)
