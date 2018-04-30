@@ -1,1 +1,1 @@
-Home Sweet Home
+Welcome to our sweet wiki. Here, we will document guidelines and other stuff. English only please.
