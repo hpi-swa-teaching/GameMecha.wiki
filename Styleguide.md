@@ -33,6 +33,10 @@ no dot after return, no space after ^
 
 in general: only use them if you need them more than once, else it may be better to create a new method for it
 
+## method names:
+
+camelcase, they should start lowercase
+
 ## blocks:
 
 descriptive iterator names
