@@ -1,12 +1,12 @@
 ### Style should be similar to the one used morphic.
 ### If you have a question which is not covered by the style guide, extend the styleguide and inform the team members about your changes
 
-## general:
+## general
 mind spelling
 
 check code after copy&paste
 
-## empty lines:
+## empty lines
 no empty lines at beginning
 ```
 SomeClass>>doSomething
@@ -19,30 +19,30 @@ not even when there is no comment or variables
 SomeClass>>doSomething
   self abandon.
 ```
-## indentation:
+## indentation
 only indent one tab per level, no adjustment to receiver of cascade, etc.
 ```
-^someObject
+^ someObject
     message;
     veryLongKeywordMessageWith: aParameter1
         with: aParameter2
         with: aParameter2;
     yourself
 ```
-## return:
+## return
 no dot after return, space after ^
 ```
 ^ true
 ```
-## temporary variables:
+## temporary variables
 
 in general: only use them if you need them more than once, else it may be better to create a new method for it
 
-## method names:
+## method names
 
 camelcase, they should start lowercase
 
-## blocks:
+## blocks
 
 descriptive iterator names
 
@@ -60,11 +60,11 @@ submorphs do: [:aMorph | aMorph adaptToWorld: aWorld].
     [str := cache at: aSymbol ifAbsent: [#’’].
     (str == #’’) ifFalse: [^str]].
 ```
-## category names:
+## category names
 
 stepping and presenter
 
 initialization
-## class names:
+## class names
 use camel case and prefix
 ```GmClassName```
