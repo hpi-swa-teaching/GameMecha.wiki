@@ -25,9 +25,9 @@ only indent one tab per level, no adjustment to receiver of cascade, etc.
     yourself
 ```
 ## return:
-no dot after return, no space after ^
+no dot after return, space after ^
 ```
-^true
+^ true
 ```
 ## temporary variables:
 
