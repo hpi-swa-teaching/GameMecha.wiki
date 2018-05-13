@@ -6,6 +6,10 @@ mind spelling
 
 check code after copy&paste
 
+check code before pushing your changes
+
+avoid direct access when not needed, use self.. (@niklas :P)
+
 ## empty lines
 no empty lines at beginning
 ```
