@@ -65,6 +65,7 @@ submorphs do: [:aMorph | aMorph adaptToWorld: aWorld].
     (str == #’’) ifFalse: [^str]].
 ```
 ## category names
+We write categories all lower case and with a space between the words.
 
 stepping and presenter
 
