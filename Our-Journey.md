@@ -1,4 +1,34 @@
-Iteration 1 - 30.04-06.05
+## XP Practices we used
+### a lot
+* acceptance tests: morphs which actually use our lib. Automatically tested and still available for easy review.
+* coding standards: set them at the beginning and refined when encountering inaccuracies. Works quite well.
+
+### a bit:
+* spike solution (tinkering around with legacy code and writing a few tests). Helps to estimate how much effort some features take without even having to write them on your own. It doesn't matter that implementation is a bit different from ours, as long as it's roughly the same idea, it's enough to estimate.
+* pair programming. didn't work very well (for some). Did it too late, not that much of a productivity increase. Often wasn't able to help the driver.
+* test-first: tobias did this, felt very weird for me. Too extreme since we wanted to declare the interfaces first . And our project is very much about usability, therefore we want to make sure our solution makes sense to swa students first, not test that it works properly.
+
+### would be cool:
+* Resources, Scope, Quality, Time: review statistics
+* sustainable development, i want to sleep :D. For real, we could give it a try.
+ 
+## Iterations
+### Iteration 1 - 30.04-06.05
 * Style Guide
 * Clean-Up
 * Keyboard-Input
+
+### Iteration 2 - 07.05-14.05
+* image manager
+* sound manager
+
+### Iteration 3 - 15.05-21.05
+* simple collision
+* collision for circle morphs
+* music manager
+* a lot of travis stuff
+
+### Iteration 4 - 22.05-28.05
+* more travis stuff, resource loading
+* spike legacy code
+* rotated rect collision
