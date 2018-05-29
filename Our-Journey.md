@@ -34,7 +34,7 @@
 * spike legacy code
 * rotated rect collision
 
-### Iteration 5 - 29.05-05.06
+### Iteration 5 - 29.05-04.06
 * incorporate feedback
 * refactoring
 * documentation
