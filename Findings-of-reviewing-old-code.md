@@ -14,3 +14,6 @@ should we state that we picked our collision detection algorithm from stackoverf
 # Collision questions
 why all this contains methods which should check something like whether a shape completly lies inside another shape
 what is a PasteUpMorph
+
+
+animations using texture atlas. loading from resources from the web (great idea). 
