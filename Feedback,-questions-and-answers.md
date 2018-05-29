@@ -36,10 +36,13 @@ Questions to patrick concerning collision
 TranslationMorph?
 ja verwendenGM
 
+
 existing intersection methods?
 nur die, die man findet, wenn man nach intersects sucht, glaube ich
 
+
 Achtung es gibt schon was um die rotaierten koordinaten zu bekommen >>> sollen das nehmen
+
 
 Können wir onside customer als practice vorstellen
 können onside customer nehmen, aber sollten das nochmal ansehen. Hier auch besonderen anforderungen das es library werden soll (interne Anforderungen sind auch externe)
@@ -47,6 +50,7 @@ können onside customer nehmen, aber sollten das nochmal ansehen. Hier auch beso
 
 his ideas?
 Kollision performanter machen
+
 
 Should we test collision hierarchically?
 entweder das testen weiter refactorn aber is abstract nicht unbedingt nötig
