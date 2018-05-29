@@ -6,6 +6,7 @@ should we state that we picked our collision detection algorithm from stackoverf
 ## Ideas from old code Collison
 - collision groups
 - collsion handling via events (blocks)
+- the idea of a margin zone around a morph and the "touching" of morphs when the morphs do not intersect but are in each others margin zone.
 
 ## similar things to our collision code
 - different collision shapes via inheritance
