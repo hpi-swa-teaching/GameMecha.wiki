@@ -33,3 +33,9 @@
 * more travis stuff, resource loading
 * spike legacy code
 * rotated rect collision
+
+### Iteration 5 - 29.05-05.06
+* incorporate feedback
+* refactoring
+* documentation
+* unix key fix
