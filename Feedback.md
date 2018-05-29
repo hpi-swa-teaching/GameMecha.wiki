@@ -1,4 +1,4 @@
-üssen SWA Studenten den Code verstehen?
+müssen SWA Studenten den Code verstehen?
 	- nein nicht unbedingt, aber Code sollte so sein, dass man reingucken
 	- ruhig auch Beispiele mit Text dokumentiert
 	
