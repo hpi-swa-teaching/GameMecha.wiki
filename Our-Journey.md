@@ -5,7 +5,7 @@
 
 ### a bit:
 * spike solution (tinkering around with legacy code and writing a few tests). Helps to estimate how much effort some features take without even having to write them on your own. It doesn't matter that implementation is a bit different from ours, as long as it's roughly the same idea, it's enough to estimate.
-* pair programming. didn't work very well (for some). Did it too late, not that much of a productivity increase. Often wasn't able to help the driver.
+* pair programming. didn't work very well (for some). Did it too late, not that much of a productivity increase. Often wasn't able to help the driver. For others it worked out better. It is true, that you are not as productive using pair programming as when programming on your own but you make fewer stupid mistakes(typos, forget something and other things which costs you time when debugging). Also it provides the possibility to directly discuss about a possible solution which in fact encourages you to implement things directly. When programming alone you often would have to discuss to the group about the bigger decisions (so it also supports the XP value of courage a bit). In addition it makes collective code ownership a bit easier and last but not least also it often is a bit more fun than programming on your own.
 * test-first: tobias did this, felt very weird for me. Too extreme since we wanted to declare the interfaces first . And our project is very much about usability, therefore we want to make sure our solution makes sense to swa students first, not test that it works properly.
 
 ### would be cool:
