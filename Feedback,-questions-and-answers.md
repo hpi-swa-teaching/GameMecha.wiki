@@ -24,7 +24,7 @@ QUALITY OVER QUANTITY
 
 
 is it normal to spend 2/3 of time with writing and debugging tests?
->>>it is normal :)
+it is normal :)
 
 
 Unterschied bounds, full boundsAntworten
@@ -34,7 +34,7 @@ bounds verwenden
 
 Questions to patrick concerning collision
 TranslationMorph?
->>ja verwendenGM
+ja verwendenGM
 
 existing intersection methods?
 nur die, die man findet, wenn man nach intersects sucht, glaube ich
@@ -46,8 +46,8 @@ können onside customer nehmen, aber sollten das nochmal ansehen. Hier auch beso
 
 
 his ideas?
->>>Kollision performanter machen
+Kollision performanter machen
 
 Should we test collision hierarchically?
->>>entweder das testen weiter refactorn aber is abstract nicht unbedingt nötig
->>>einige methoden, wie das add morph oder so müssen aber glaube nicht alle methoden hierarchisch machen
+entweder das testen weiter refactorn aber is abstract nicht unbedingt nötig
+einige methoden, wie das add morph oder so müssen aber glaube nicht alle methoden hierarchisch machen
