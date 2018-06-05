@@ -42,3 +42,4 @@
 * prototype collision acceptance test
 
 ### Iteration 6 - 05.06-11.06
+* create Demo-Game (doubling as tutorial)
