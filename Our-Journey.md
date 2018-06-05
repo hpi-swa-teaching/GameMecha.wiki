@@ -43,3 +43,7 @@
 
 ### Iteration 6 - 05.06-11.06
 * create Demo-Game (doubling as tutorial)
+* unix key fix - still not done - 
+* create resource locator
+* add resource Manager loadall without filenames 
+* rework pheno acceptance test: compile methods with description
