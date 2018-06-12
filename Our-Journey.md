@@ -47,3 +47,8 @@
 * create resource locator
 * add resource Manager loadall without filenames 
 * rework pheno acceptance test: compile methods with description
+
+### Iteration 7 - 12.06-18.06
+* complete Demo Game
+* fix key bug
+* create performance test
