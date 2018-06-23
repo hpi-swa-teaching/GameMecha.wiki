@@ -8,7 +8,7 @@
   
 - Check what is being merged, don't just accept everything
 
-- Run tests before push
+- Run tests before pushing new changes
 
 - Notify group when changing external files. When external files are changed, reset hard before pushing
 
