@@ -1,14 +1,26 @@
 ### Style should be similar to the one used morphic.
 ### If you have a question which is not covered by the style guide, extend the styleguide and inform the team members about your changes
 
+# Behavior when coding
+
+## git
+- Write short and descriptive commit messages.
+  
+- Check what is being merged, don't just accept
+
+- Run tests before push
+
+- Notify group when changing external files. When external files are changed, reset hard before pushing
+
+
+# Looks of code
+
 ## general
-mind spelling
+- mind spelling
 
-check code after copy&paste
+- check code after copy&paste
 
-check code before pushing your changes
-
-avoid direct access when not needed, use self..
+- avoid direct access when not needed, use self..
 
 ## empty lines
 no empty lines at beginning
@@ -48,11 +60,11 @@ camelcase, they should start lowercase
 
 ## blocks
 
-descriptive iterator names
+- descriptive iterator names
 
-no dot at end of block
+- no dot at end of block
 
-return of last statement will be returned [nice to know]
+- return of last statement will be returned [nice to know]
 
 **examples for a good block:**
 ```
@@ -65,11 +77,11 @@ submorphs do: [:aMorph | aMorph adaptToWorld: aWorld].
     (str == #’’) ifFalse: [^str]].
 ```
 ## category names
-We write categories all lower case and with a space between the words.
+We write categories all lower case and with a space between the words, eg:
 
-stepping and presenter
+- stepping and presenter
 
-initialization
+- initialization
 
 don't put so much effort into these, i guess we have to do in the end anyways
 ## class names
