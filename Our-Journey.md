@@ -52,6 +52,7 @@
 * complete Demo Game
 * fix key bug
 * create performance test
+* store sound&image in methods
 ### Iteration 8 - 19.06-26.06
 * Register for Key events
 * Keyhandler acceptance test
