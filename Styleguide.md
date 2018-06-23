@@ -6,7 +6,7 @@
 ## git
 - Write short and descriptive commit messages.
   
-- Check what is being merged, don't just accept
+- Check what is being merged, don't just accept everything
 
 - Run tests before push
 
