@@ -87,3 +87,7 @@ don't put so much effort into these, i guess we have to do in the end anyways
 ## class names
 use camel case and prefix
 ```GmClassName```
+
+## class comments
+Classes in GM-Core start with: A GMClassName is a ....
+Classes in GM-AcceptanceTest and GM-Test start with: This is a ...
